@@ -1,0 +1,64 @@
+Message String : 69108103971099710832101110991141211121161051111103298121326510797115104
+69108103971099710832101110991141211121161051111103298121326510797115104
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+Generating private key
+Calcualte beta : 
+Large prime : 715000011164000010756000008311000022035000007321000013303000026888000019743
+Primitive element : 8942000010778000004652000004530000006019000016327000027980000024367
+Private key : 23897000008635000031219000012712000004231
+Beta : 279500200066076788894410768060342829592989912757448592160762645857406028053
+Calculating ephermal key : 
+Calculating r : 
+Calculating kE inverse : 
+eph key inverse 
+236112695981496473584579723799639797740471483698305997144288033926658410903
+temp4:132824184612211939130527033267622306673042464600823538551430408688980974376
+q : 715000011164000010756000008311000022035000007321000013303000026888000019742
+Calculating  signature : 
+kE : 13550000008294000028605000011575000029918000026816000003196000030204000013005
+r  : 180099975527524622658684326295876768391744500404718818598657698886215162156
+signature : 298615209158317363260196633073846123658334953085592116296534751277692309518
+msg : 69108103971099710832101110991141211121161051111103298121326510797115104
+Calculating (beta^r)mod(p)
+Calculating (r^s)mod(p)
+computing t = (beta^r)*(r^sig)mod(p)) 
+t : 509180224829374208596906777478789645457049155701116092428228981275190514904
+computing t = prim_ele^x : 
+t from alpha^x : 509180224829374208596906777478789645457049155701116092428228981275190514904
+The Signature is a Valid signature
+Total Execution  time : 12.095000

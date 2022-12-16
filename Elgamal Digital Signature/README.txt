@@ -1,0 +1,1 @@
+elgamal_b.c is the main file

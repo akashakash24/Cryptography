@@ -1,0 +1,179 @@
+Message String : 69108103971099710832101110991141211121161051111103298121326510797115104
+69108103971099710832101110991141211121161051111103298121326510797115104
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+FAST CHECK : Prime Number is passing
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+Generating private key
+Calcualte beta : 
+Large prime : 12160000024524000007001000029642000027554000025778000004959000013704000012571000006099000007164000013760000012510000015769000020571000032327000015816000009419
+Primitive element : 854000029407000014079000021355000016310000016463000024397000008710000024781000016680000014544000003614000010094000029789000021082000012668000020221000021257
+Private key : 12936000001596000021796000001222000020944000005511000013312000025095000024026
+Beta : 10437780212913039469591821629682516965708268876707711703965070028984510430157236686394687805281613131125159321722307416072639218305863232348568671826442723119
+Calculating ephermal key : 
+Calculating r : 
+Calculating kE inverse : 
+eph key inverse 
+7753662565890298105863868548904528197899683949115118689002208354294901984489184442231692533755017629579391861377532863486442961211567140572369271370749161495
+temp4:120680726430170318709346495748519490574261530053789642257910234821285414721123071337607520105141130471087215025109648220181089847259117663289157804401161700
+q : 12160000024524000007001000029642000027554000025778000004959000013704000012571000006099000007164000013760000012510000015769000020571000032327000015816000009418
+Calculating  signature : 
+kE : 28052000031026000031049000015580000013334000012847000003126000005204000003350000026110000027557000021626000031693000024156000009746000022048000019076000015447
+r  : 7884066102717568057424170108426365416521676757845800133490724857593398743241752598363278328442752567515915444875617599926691695415336932541314334278852422919
+signature : 5391871569895852020492496871006668776698246010779875029989332260608951247106900681205886658010269117073999731616248512358005960617375407769795227880086276598
+msg : 69108103971099710832101110991141211121161051111103298121326510797115104
+Calculating (beta^r)mod(p)
+Calculating (r^s)mod(p)
+computing t = (beta^r)*(r^sig)mod(p)) 
+t : 588774329063305402089850571118019080969482487007337336783205876288993664978767550296057128483293476871296747177280159227258483404753780267850054975750332975
+computing t = prim_ele^x : 
+t from alpha^x : 588774329063305402089850571118019080969482487007337336783205876288993664978767550296057128483293476871296747177280159227258483404753780267850054975750332975
+The Signature is a Valid signature
+Total Execution  time : 102.539000

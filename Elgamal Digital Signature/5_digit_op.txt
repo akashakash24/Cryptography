@@ -1,0 +1,45 @@
+Message String : 69108103971099710832101110991141211121161051111103298121326510797115104
+69108103971099710832101110991141211121161051111103298121326510797115104
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FASK CHECK FAILED : redo random number generation
+FAST CHECK : Prime Number is passing
+Found a prime
+Generating private key
+Calcualte beta : 
+Large prime : 12071
+Primitive element : 3727
+Private key : 17527
+Beta : 2962
+Calculating ephermal key : 
+Calculating r : 
+Calculating kE inverse : 
+eph key inverse 
+8187
+temp4:2885
+q : 12070
+Calculating  signature : 
+kE : 2953
+r  : 4187
+signature : 10575
+msg : 69108103971099710832101110991141211121161051111103298121326510797115104
+Calculating (beta^r)mod(p)
+Calculating (r^s)mod(p)
+computing t = (beta^r)*(r^sig)mod(p)) 
+t : 5870
+computing t = prim_ele^x : 
+t from alpha^x : 5870
+The Signature is a Valid signature
+Total Execution  time : 0.077000
