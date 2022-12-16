@@ -1,0 +1,319 @@
+vl-akasb-tiger{27}> gcc feistel_cipher.c -o feistel_cipher
+vl-akasb-tiger{28}> ./feistel_cipher
+Enter Plain Text Message 1:
+feistel cipher assignment by akash
+Enter Plain Text Message 2:
+Feistel cipher assignment by akash
+Plain Message txt 1 : feistel cipher assignment by akash
+
+Plain Message txt 2 : Feistel cipher assignment by akash
+
+Message Length : 35 
+ Padding Length : 5
+Padded Message Length : 40
+Text in blocks - Number of Blocks : 5
+Block 0 : [66 65 69 73 74 65 6c 20 ]
+Block 1 : [63 69 70 68 65 72 20 61 ]
+Block 2 : [73 73 69 67 6e 6d 65 6e ]
+Block 3 : [74 20 62 79 20 61 6b 61 ]
+Block 4 : [73 68 a 2a 2a 2a 2a 2a ]
+Message Length : 35 
+ Padding Length : 5
+Padded Message Length : 40
+Text in blocks - Number of Blocks : 5
+Block 0 : [46 65 69 73 74 65 6c 20 ]
+Block 1 : [63 69 70 68 65 72 20 61 ]
+Block 2 : [73 73 69 67 6e 6d 65 6e ]
+Block 3 : [74 20 62 79 20 61 6b 61 ]
+Block 4 : [73 68 a 2a 2a 2a 2a 2a ]
+Length of Original Plain Text : 35
+Length of Padded Message : 40
+No of 64 bit blocks in padded msg txt : 5
+ k0 : 5245
+ k1 : 1512
+ k2 : 5669
+ k3 : 8372
+ k4 : 4677
+ k5 : 4587
+ k6 : 4823
+ k7 : 3188
+ k8 : 1382
+ k9 : 7670
+ k10 : 7057
+ k11 : 5093
+ k12 : 7150
+ k13 : 4791
+ k14 : 8996
+ k15 : 6195
+Encrypted Message 1  : 
+Text in blocks - Number of Blocks : 5
+Block 0 : [ea f7 f4 b8 b8 b3 b8 af ]
+Block 1 : [5c 47 1f 5e 32 30 2e 3b ]
+Block 2 : [77 78 7a 71 e6 ee f3 f0 ]
+Block 3 : [b0 fd fd f7 30 6c 29 3f ]
+Block 4 : [c4 c8 c2 c2 9a 89 ec c1 ]
+74656c2053575d46
+53575d4683969bd4
+83969bd4ded9d3c7
+ded9d3c75d434a0
+5d434a00000
+eaefe4f0e9f6f2b7
+e9f6f2b7eae3e2f7
+eae3e2f73e232e6b
+3e232e6b7f747e61
+7f747e61e1fdf1b3
+e1fdf1b3dfd3dcc1
+dfd3dcc1f8e1e4ac
+f8e1e4ac68626971
+686269719c868dcd
+9c868dcdb8b3b8af
+b8b3b8afeaf7f4b8
+65722061161b41d
+161b41d7c6f397b
+7c6f397befe1fee8
+efe1fee8948cde99
+948cde99fbf7e9ff
+fbf7e9ffabb2eda5
+abb2eda5a9a9bdaa
+a9a9bdaa3a21773f
+3a21773f52504f52
+52504f52cdd780cf
+cdd780cfe5e0fae5
+e5e0fae53827793c
+3827793c32312f35
+32312f35aab6e6ab
+aab6e6ab32302e3b
+32302e3b5c471f5e
+6e6d656e251916
+25191623242820
+2324282037332f2f
+37332f2fe2a7
+e2a7abadb0b0
+abadb0b03a373230
+3a373230dfd5c2c3
+dfd5c2c38b84888a
+8b84888a2e263a31
+2e263a31343a3732
+343a373269667f76
+69667f765d56525d
+5d56525db2bba6aa
+b2bba6aa1934
+1934e6eef3f0
+e6eef3f077787a71
+20616b612172362c
+2172362c1444a43
+1444a43ecbcf8ed
+ecbcf8edb9f7fdf1
+b9f7fdf18bd99c89
+8bd99c89b9f6f1f2
+b9f6f1f2d38dc2d6
+d38dc2d6feb3bdbe
+feb3bdbefea2e6f8
+fea2e6f89454a4e
+9454a4e55e4f53
+55e4f53f2bbbdb3
+f2bbbdb348155049
+4815504946c42
+46c42306c293f
+306c293fb0fdfdf7
+2a2a2a2a564a2ef
+564a2efe3e7e3e0
+e3e7e3e0435c3816
+435c38169b949492
+9b94949217a6f41
+17a6f41959b969f
+959b969f25345b74
+25345b74565a5e57
+565a5e57acbfdbfe
+acbfdbfe2924212f
+2924212fe7f392b5
+e7f392b5beb6babe
+beb6babe20325775
+203257754a41434f
+4a41434f9a89ecc1
+9a89ecc1c4c8c2c2
+74656c2073575d46
+73575d4643565b14
+43565b147e595347
+7e5953477d636a20
+7d636a208aafa4b0
+8aafa4b0c9d6d297
+c9d6d2978aa3a2b7
+8aa3a2b75e434eb
+5e434eb9fb4bea1
+9fb4bea111d1153
+11d11537f535c41
+7f535c4118144c
+18144cc8e2e9f1
+c8e2e9f13c262d6d
+3c262d6dd8f3f8ef
+d8f3f8ef4a575418
+65722061161b41d
+161b41d7c6f397b
+7c6f397befe1fee8
+efe1fee8948cde99
+948cde99fbf7e9ff
+fbf7e9ffabb2eda5
+abb2eda5a9a9bdaa
+a9a9bdaa3a21773f
+3a21773f52504f52
+52504f52cdd780cf
+cdd780cfe5e0fae5
+e5e0fae53827793c
+3827793c32312f35
+32312f35aab6e6ab
+aab6e6ab32302e3b
+32302e3b5c471f5e
+6e6d656e251916
+25191623242820
+2324282037332f2f
+37332f2fe2a7
+e2a7abadb0b0
+abadb0b03a373230
+3a373230dfd5c2c3
+dfd5c2c38b84888a
+8b84888a2e263a31
+2e263a31343a3732
+343a373269667f76
+69667f765d56525d
+5d56525db2bba6aa
+b2bba6aa1934
+1934e6eef3f0
+e6eef3f077787a71
+20616b612172362c
+2172362c1444a43
+1444a43ecbcf8ed
+ecbcf8edb9f7fdf1
+b9f7fdf18bd99c89
+8bd99c89b9f6f1f2
+b9f6f1f2d38dc2d6
+d38dc2d6feb3bdbe
+feb3bdbefea2e6f8
+fea2e6f89454a4e
+9454a4e55e4f53
+55e4f53f2bbbdb3
+f2bbbdb348155049
+4815504946c42
+46c42306c293f
+306c293fb0fdfdf7
+2a2a2a2a564a2ef
+564a2efe3e7e3e0
+e3e7e3e0435c3816
+435c38169b949492
+9b94949217a6f41
+17a6f41959b969f
+959b969f25345b74
+25345b74565a5e57
+565a5e57acbfdbfe
+acbfdbfe2924212f
+2924212fe7f392b5
+e7f392b5beb6babe
+beb6babe20325775
+203257754a41434f
+4a41434f9a89ecc1
+9a89ecc1c4c8c2c2
+U and V (msg1 and msg2) :
+Block : 0 Comparison of U & V 
+u1 74656c2053575d46 v1 74656c2073575d46 hd : 1
+u2 53575d4683969bd4 v2 73575d4643565b14 hd : 9
+u3 83969bd4ded9d3c7 v3 43565b147e595347 hd : 13
+u4 ded9d3c75d434a00 v4 7e5953477d636a20 hd : 9
+u5 5d434a0000000000 v5 7d636a208aafa4b0 hd : 19
+u6 eaefe4f0e9f6f2b7 v6 8aafa4b0c9d6d297 hd : 9
+u7 e9f6f2b7eae3e2f7 v7 c9d6d2978aa3a2b7 hd : 9
+u8 eae3e2f73e232e6b v8 8aa3a2b75e434e0b hd : 13
+u9 3e232e6b7f747e61 v9 5e434e0b9fb4bea1 hd : 17
+u10 7f747e61e1fdf1b3 v10 9fb4bea1011d1153 hd : 21
+u11 e1fdf1b3dfd3dcc1 v11 011d11537f535c41 hd : 17
+u12 dfd3dcc1f8e1e4ac v12 7f535c411801044c hd : 17
+u13 f8e1e4ac68626971 v13 1801044cc8e2e9f1 hd : 17
+u14 686269719c868dcd v14 c8e2e9f13c262d6d hd : 13
+u15 9c868dcdb8b3b8af v15 3c262d6dd8f3f8ef hd : 13
+u16 b8b3b8afeaf7f4b8 v16 d8f3f8ef4a575418 hd : 13
+Block : 1 Comparison of U & V 
+u1 65722061161b041d v1 65722061161b041d hd : 0
+u2 161b041d7c6f397b v2 161b041d7c6f397b hd : 0
+u3 7c6f397befe1fee8 v3 7c6f397befe1fee8 hd : 0
+u4 efe1fee8948cde99 v4 efe1fee8948cde99 hd : 0
+u5 948cde99fbf7e9ff v5 948cde99fbf7e9ff hd : 0
+u6 fbf7e9ffabb2eda5 v6 fbf7e9ffabb2eda5 hd : 0
+u7 abb2eda5a9a9bdaa v7 abb2eda5a9a9bdaa hd : 0
+u8 a9a9bdaa3a21773f v8 a9a9bdaa3a21773f hd : 0
+u9 3a21773f52504f52 v9 3a21773f52504f52 hd : 0
+u10 52504f52cdd780cf v10 52504f52cdd780cf hd : 0
+u11 cdd780cfe5e0fae5 v11 cdd780cfe5e0fae5 hd : 0
+u12 e5e0fae53827793c v12 e5e0fae53827793c hd : 0
+u13 3827793c32312f35 v13 3827793c32312f35 hd : 0
+u14 32312f35aab6e6ab v14 32312f35aab6e6ab hd : 0
+u15 aab6e6ab32302e3b v15 aab6e6ab32302e3b hd : 0
+u16 32302e3b5c471f5e v16 32302e3b5c471f5e hd : 0
+Block : 2 Comparison of U & V 
+u1 6e6d656e02051916 v1 6e6d656e02051916 hd : 0
+u2 0205191623242820 v2 0205191623242820 hd : 0
+u3 2324282037332f2f v3 2324282037332f2f hd : 0
+u4 37332f2f0e020a07 v4 37332f2f0e020a07 hd : 0
+u5 0e020a07abadb0b0 v5 0e020a07abadb0b0 hd : 0
+u6 abadb0b03a373230 v6 abadb0b03a373230 hd : 0
+u7 3a373230dfd5c2c3 v7 3a373230dfd5c2c3 hd : 0
+u8 dfd5c2c38b84888a v8 dfd5c2c38b84888a hd : 0
+u9 8b84888a2e263a31 v9 8b84888a2e263a31 hd : 0
+u10 2e263a31343a3732 v10 2e263a31343a3732 hd : 0
+u11 343a373269667f76 v11 343a373269667f76 hd : 0
+u12 69667f765d56525d v12 69667f765d56525d hd : 0
+u13 5d56525db2bba6aa v13 5d56525db2bba6aa hd : 0
+u14 b2bba6aa01090304 v14 b2bba6aa01090304 hd : 0
+u15 01090304e6eef3f0 v15 01090304e6eef3f0 hd : 0
+u16 e6eef3f077787a71 v16 e6eef3f077787a71 hd : 0
+Block : 3 Comparison of U & V 
+u1 20616b612172362c v1 20616b612172362c hd : 0
+u2 2172362c01444a43 v2 2172362c01444a43 hd : 0
+u3 01444a43ecbcf8ed v3 01444a43ecbcf8ed hd : 0
+u4 ecbcf8edb9f7fdf1 v4 ecbcf8edb9f7fdf1 hd : 0
+u5 b9f7fdf18bd99c89 v5 b9f7fdf18bd99c89 hd : 0
+u6 8bd99c89b9f6f1f2 v6 8bd99c89b9f6f1f2 hd : 0
+u7 b9f6f1f2d38dc2d6 v7 b9f6f1f2d38dc2d6 hd : 0
+u8 d38dc2d6feb3bdbe v8 d38dc2d6feb3bdbe hd : 0
+u9 feb3bdbefea2e6f8 v9 feb3bdbefea2e6f8 hd : 0
+u10 fea2e6f809454a4e v10 fea2e6f809454a4e hd : 0
+u11 09454a4e550e4f53 v11 09454a4e550e4f53 hd : 0
+u12 550e4f53f2bbbdb3 v12 550e4f53f2bbbdb3 hd : 0
+u13 f2bbbdb348155049 v13 f2bbbdb348155049 hd : 0
+u14 48155049460c0402 v14 48155049460c0402 hd : 0
+u15 460c0402306c293f v15 460c0402306c293f hd : 0
+u16 306c293fb0fdfdf7 v16 306c293fb0fdfdf7 hd : 0
+Block : 4 Comparison of U & V 
+u1 2a2a2a2a564a2e0f v1 2a2a2a2a564a2e0f hd : 0
+u2 564a2e0fe3e7e3e0 v2 564a2e0fe3e7e3e0 hd : 0
+u3 e3e7e3e0435c3816 v3 e3e7e3e0435c3816 hd : 0
+u4 435c38169b949492 v4 435c38169b949492 hd : 0
+u5 9b949492170a6f41 v5 9b949492170a6f41 hd : 0
+u6 170a6f41959b969f v6 170a6f41959b969f hd : 0
+u7 959b969f25345b74 v7 959b969f25345b74 hd : 0
+u8 25345b74565a5e57 v8 25345b74565a5e57 hd : 0
+u9 565a5e57acbfdbfe v9 565a5e57acbfdbfe hd : 0
+u10 acbfdbfe2924212f v10 acbfdbfe2924212f hd : 0
+u11 2924212fe7f392b5 v11 2924212fe7f392b5 hd : 0
+u12 e7f392b5beb6babe v12 e7f392b5beb6babe hd : 0
+u13 beb6babe20325775 v13 beb6babe20325775 hd : 0
+u14 203257754a41434f v14 203257754a41434f hd : 0
+u15 4a41434f9a89ecc1 v15 4a41434f9a89ecc1 hd : 0
+u16 9a89ecc1c4c8c2c2 v16 9a89ecc1c4c8c2c2 hd : 0
+Decrypted Message 1 in blocks : 
+Text in blocks - Number of Blocks : 5
+Block 0 : [66 65 69 73 74 65 6c 20 ]
+Block 1 : [63 69 70 68 65 72 20 61 ]
+Block 2 : [73 73 69 67 6e 6d 65 6e ]
+Block 3 : [74 20 62 79 20 61 6b 61 ]
+Block 4 : [73 68 a 2a 2a 2a 2a 2a ]
+Decrypted Message 2 in blocks : 
+Text in blocks - Number of Blocks : 5
+Block 0 : [46 65 69 73 74 65 6c 20 ]
+Block 1 : [63 69 70 68 65 72 20 61 ]
+Block 2 : [73 73 69 67 6e 6d 65 6e ]
+Block 3 : [74 20 62 79 20 61 6b 61 ]
+Block 4 : [73 68 a 2a 2a 2a 2a 2a ]
+Decrypted Text 1 : feistel cipher assignment by akash
+
+Decrypted Text 2 : Feistel cipher assignment by akash
+
+vl-akasb-tiger{29}> 
